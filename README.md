@@ -369,7 +369,16 @@ Hibernate uses:
 This ensures Hibernate validates the schema instead
 of automatically creating or modifying database tables.
 
-## 12. Key Concepts Demonstrated
+## 12. SonarCloud Integration
+
+SonarCloud Link : https://sonarcloud.io/project/overview?id=prtkcse_circuit_guard_resilient_order_management_system
+
+SonarCloud Dashboard
+
+<img width="948" height="462" alt="image" src="https://github.com/user-attachments/assets/ba20fffd-0b9c-445e-908c-747939567d59" />
+
+
+## 13. Key Concepts Demonstrated
 
 - Circuit Breaker pattern
 - Fault tolerance
